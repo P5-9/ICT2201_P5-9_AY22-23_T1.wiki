@@ -6,7 +6,7 @@ This project is a  workload management system for the ambulance team of a major 
 ## Team Members' Roles
 | Name | Role(s) |
 | --- | --- |
-| NGUYEN YEN NHI | Back-end developer |
+| NGUYEN YEN NHI | Back-end developer / QA Engineer |
 | TAN TECK LING | Tech lead / Full-stack developer |
 | OLIVIA DELORES XAVIER | Team lead / Front-end developer |
 | TAN JIA JIA SERENE | UI/UX designer |
