@@ -6,13 +6,14 @@ This project is a  workload management system for the ambulance team of a major 
 ## Team Members' Roles
 | Name | Role(s) |
 | --- | --- |
-| NGUYEN YEN NHI | - |
-| TAN TECK LING | - |
-| OLIVIA DELORES XAVIER | - |
-| TAN JIA JIA SERENE | - |
+| NGUYEN YEN NHI | Back-end developer |
+| TAN TECK LING | Tech lead/ Full-stack developer |
+| OLIVIA DELORES XAVIER | Team lead/Front-end developer |
+| TAN JIA JIA SERENE | UI/UX designer |
 
 ## Project Updates
 | Date | Description |
 | --- | --- |
-| 31/8/2022 | Group Wiki and project board created  |
+| 31/08/2022 | Group Wiki and project board created  |
+| 02/09/2022 | Members' roles update  |
 
