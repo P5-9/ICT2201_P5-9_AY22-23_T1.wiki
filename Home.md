@@ -1,7 +1,7 @@
 # Welcome to the ICT2101-2201-Team-Project wiki for Group P5-9!
 
 ## Introduction
-This project is a  workload management system for the ambulance team of a major hospital. Our team intends to address the problem by...(tbc)
+This project is a  workload management system for the ambulance team of a major hospital. Our team intends to address the problem by creating an interactive and user-friendly application that would allow quick viewing of important information, such as their job assignments, task allocations, and also their availability.
 
 ## Team Members' Roles
 | Name | Role(s) |
@@ -16,4 +16,5 @@ This project is a  workload management system for the ambulance team of a major 
 | --- | --- |
 | 31/08/2022 | Group Wiki and project board created  |
 | 02/09/2022 | Members' roles update  |
+| 03/09/2022 | Introduction update  |
 
