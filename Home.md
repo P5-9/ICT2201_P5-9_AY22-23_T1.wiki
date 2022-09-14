@@ -18,3 +18,5 @@ This project is a  workload management system for the ambulance team of a major 
 | 02/09/2022 | Members' roles update  |
 | 03/09/2022 | Introduction update  |
 
+## Client Meeting Minutes
+[2201 Meeting Minutes.docx](https://github.com/P5-9/ICT2201_P5-9_AY22-23_T1/files/9566422/2201.Meeting.Minutes.docx)
