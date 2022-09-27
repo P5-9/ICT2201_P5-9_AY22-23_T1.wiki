@@ -18,6 +18,7 @@ This project is the creation of a workload management system for the ambulance t
 | 02/09/2022 | Members' roles update  |
 | 03/09/2022 | Introduction update  |
 | 14/09/2022 | Added meeting minutes  |
+| 24/09/2022 | Submitted Milestone 1 |
 
 ## Client Meeting Minutes
 [2201 Meeting Minutes.docx](https://github.com/P5-9/ICT2201_P5-9_AY22-23_T1/files/9566422/2201.Meeting.Minutes.docx)
