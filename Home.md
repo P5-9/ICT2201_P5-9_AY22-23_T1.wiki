@@ -25,7 +25,7 @@ c. Staff View
 Link: https://miro.com/app/board/uXjVPYU4NPM=/
 This wireframe is to have a birds-eye view of the workload system.
 
-### Team Members' Roles
+## Team Members' Roles
 | Name | Role(s) |
 | --- | --- |
 | NGUYEN YEN NHI | Back-end developer / QA Engineer |
@@ -33,7 +33,7 @@ This wireframe is to have a birds-eye view of the workload system.
 | OLIVIA DELORES XAVIER | Team lead / Front-end developer |
 | TAN JIA JIA SERENE | UI/UX designer |
 
-### Project Updates
+## Project Updates
 | Date | Description |
 | --- | --- |
 | 31/08/2022 | Group Wiki and project board created  |
@@ -44,5 +44,6 @@ This wireframe is to have a birds-eye view of the workload system.
 | 29/10/2022 | Submitted Milestone 2 |
 | 26/11/2022 | Submitted Milestone 3 |
 
-### Client Meeting Minutes
+## Client Meeting Minutes
 [2201 Meeting Minutes.docx](https://github.com/P5-9/ICT2201_P5-9_AY22-23_T1/files/9566422/2201.Meeting.Minutes.docx)
+-more can be found in project board.
